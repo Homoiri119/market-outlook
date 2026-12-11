@@ -666,6 +666,16 @@
 "computed_at": "2026-12-10 16:41 JST",
 "late": true,
 "futures_method": "daily_close",
+"actual_move": 0.006188730583340688,
+"hit": true
+},
+{
+"date": "2026-12-11",
+"direction": "STRONG_DOWN",
+"expected_move": -0.027602837133494786,
+"computed_at": "2026-12-11 18:17 JST",
+"late": true,
+"futures_method": "daily_close",
 "actual_move": null,
 "hit": null
 }
