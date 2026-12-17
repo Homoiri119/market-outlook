@@ -706,8 +706,8 @@
 "computed_at": "2026-12-16 17:38 JST",
 "late": true,
 "futures_method": "daily_close",
-"actual_move": null,
-"hit": null
+"actual_move": -0.012226132917799368,
+"hit": true
 },
 {
 "date": "2026-12-17",
@@ -715,6 +715,16 @@
 "expected_move": 0.01200557673768983,
 "computed_at": "2026-12-17 09:09 JST",
 "late": true,
+"futures_method": "daily_close",
+"actual_move": null,
+"hit": null
+},
+{
+"date": "2026-12-18",
+"direction": "STRONG_UP",
+"expected_move": 0.047334718370208834,
+"computed_at": "2026-12-18 07:10 JST",
+"late": false,
 "futures_method": "daily_close",
 "actual_move": null,
 "hit": null
