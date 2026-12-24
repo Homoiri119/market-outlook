@@ -1,18 +1,18 @@
 {
  "ticker": "TOPIX連動ETF 1305",
- "asof": "2026-12-23",
- "close": 4142.0,
- "ma25_dev": 0.014668848539484358,
- "ma200_dev": -0.005657095736112505,
- "dd250": -0.06858556330110188,
- "day_ret": -0.00552220888355337,
- "trend_on": false,
+ "asof": "2026-12-24",
+ "close": 4172.0,
+ "ma25_dev": 0.0211274500205596,
+ "ma200_dev": 0.0015496171569386874,
+ "dd250": -0.06183944232066563,
+ "day_ret": 0.007242877836793893,
+ "trend_on": true,
  "trend_was_on": false,
  "positions": [],
  "exits": [],
  "entries": [],
  "current_units": 0,
- "target_units": 0,
+ "target_units": 3,
  "recent_trades": [
   {
    "kind": "B",
@@ -75,5 +75,5 @@
    "ret": 0.251627728839525
   }
  ],
- "generated_at": "2026-12-24 08:01 JST"
+ "generated_at": "2026-12-25 07:59 JST"
 }

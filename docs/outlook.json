@@ -1,99 +1,99 @@
 {
-  "date": "2026-12-24",
-  "direction": "DOWN",
-  "expected_move": -0.0020984743858253586,
+  "date": "2026-12-25",
+  "direction": "STRONG_UP",
+  "expected_move": 0.013221463815123024,
   "confidence": 0.6,
-  "implied_gap": -0.002909591823616542,
-  "model_return": 0.0052015825542952926,
-  "nikkei_prev_close": 61438.76171875,
-  "nikkei_prev_date": "2026-12-21",
-  "nikkei_futures": 61260.0,
-  "implied_open_level": 61309.83405098638,
+  "implied_gap": 0.014010271157600252,
+  "model_return": 0.006122197732827984,
+  "nikkei_prev_close": 60196.62890625,
+  "nikkei_prev_date": "2026-12-23",
+  "nikkei_futures": 61040.0,
+  "implied_open_level": 60992.51645712638,
   "futures_source": "NKD=F",
-  "futures_asof": "2026-12-23",
+  "futures_asof": "2026-12-24",
   "futures_method": "daily_close",
-  "computed_at": "2026-12-24 08:00 JST",
+  "computed_at": "2026-12-25 07:59 JST",
   "late": false,
-  "expected_range_low": -0.01006054397186107,
-  "expected_range_high": 0.005863595200210353,
-  "expected_open_low": 60820.654354901824,
-  "expected_open_high": 61799.01374707093,
-  "nikkei_ma25": 59235.17390625,
-  "nikkei_vs_ma25": 0.03720066418624117,
-  "vix_regime": "watch",
-  "us_detail": "2026-12-23 米国終値: S&P500 N/A / NASDAQ N/A / Dow N/A / VIX 15.7 / USD/JPY +0.05%",
+  "expected_range_low": 0.005545079501419622,
+  "expected_range_high": 0.020897848128826425,
+  "expected_open_low": 60530.423999252605,
+  "expected_open_high": 61454.608915000135,
+  "nikkei_ma25": 59342.68515625,
+  "nikkei_vs_ma25": 0.014390042306841263,
+  "vix_regime": "calm",
+  "us_detail": "2026-12-24 米国終値: S&P500 +0.71% / NASDAQ +0.63% / Dow +0.86% / VIX 14.8 (-0.9) / USD/JPY +0.20%",
   "us_market": {
-    "date": "2026-12-23",
-    "sp500_return": null,
-    "nasdaq_return": null,
-    "dow_return": null,
-    "vix_close": 15.680000305175781,
-    "vix_change": null,
-    "usdjpy_return": 0.0004947791504237298,
-    "sentiment": "neutral",
-    "sox_return": -0.029070364614049993,
-    "sox_level": 9831.2646484375,
+    "date": "2026-12-24",
+    "sp500_return": 0.0071140017119928345,
+    "nasdaq_return": 0.006320256502857502,
+    "dow_return": 0.008635363422288211,
+    "vix_close": 14.819999694824219,
+    "vix_change": -0.8600006103515625,
+    "usdjpy_return": 0.0020111022284805546,
+    "sentiment": "risk_on",
+    "sox_return": -0.008952719817387544,
+    "sox_level": 9743.2529296875,
     "us10y_level": 5.0279998779296875,
-    "us10y_change_bp": 1.7999649047851562,
-    "wti_return": -0.037467348469579886,
-    "wti_level": 81.18000030517578
+    "us10y_change_bp": 0.0,
+    "wti_return": -0.004428596460783085,
+    "wti_level": 80.93000030517578
   },
   "sectors": [
     {
       "name": "半導体・電子部品",
-      "score": -0.029070364614049993,
+      "score": -0.0013162316572650212,
       "driver": "SOX半導体・NASDAQ"
     },
     {
       "name": "電機・精密",
-      "score": -0.029070364614049993,
+      "score": 0.0014938461324875973,
       "driver": "SOX・ハイテク"
     },
     {
       "name": "自動車・輸送機",
-      "score": 0.0004947791504237298,
+      "score": 0.0045625519702366946,
       "driver": "円安・米国株"
     },
     {
       "name": "機械",
-      "score": 0.0004947791504237298,
+      "score": 0.0045625519702366946,
       "driver": "米国株・円安"
     },
     {
       "name": "情報通信・グロース",
-      "score": -0.0008999824523925782,
+      "score": 0.003160128251428751,
       "driver": "NASDAQ・金利低下"
     },
     {
       "name": "銀行",
-      "score": 0.0008999824523925782,
+      "score": 0.0,
       "driver": "米10年債利回り"
     },
     {
       "name": "証券・保険",
-      "score": 0.0008999824523925782,
+      "score": 0.0035570008559964172,
       "driver": "利回り・米国株"
     },
     {
       "name": "エネルギー・鉱業",
-      "score": -0.037467348469579886,
+      "score": -0.004428596460783085,
       "driver": "WTI原油"
     },
     {
       "name": "商社・卸売",
-      "score": -0.037467348469579886,
+      "score": 0.0013427026256048746,
       "driver": "原油・米国株"
     },
     {
       "name": "不動産",
-      "score": -0.0008999824523925782,
+      "score": -0.0,
       "driver": "金利低下"
     },
     {
       "name": "医薬・食品(ディフェンシブ)",
-      "score": null,
+      "score": -0.00213420051359785,
       "driver": "リスクオフ耐性"
     }
   ],
-  "narrative": "本日の東京市場は、日経225が前日終値(61,439円)に対し 約 -0.21%(61,310円 近辺)で寄り付く見通しです。方向感: 【下落】\n主な背景: 日経先物 -0.29%、SOX -2.91%(半導体安)。\n内訳: 日経先物ギャップ -0.29%(主指標) / 回帰モデル予測 +0.52%。\n(寄り付き前の推定値であり、投資判断の最終責任は利用者本人にあります。)"
+  "narrative": "本日の東京市場は、日経225が前日終値(60,197円)に対し 約 +1.32%(60,993円 近辺)で寄り付く見通しです。方向感: 【大幅上昇】\n主な背景: 日経先物 +1.40%、NASDAQ +0.63%、S&P500 +0.71%。\n内訳: 日経先物ギャップ +1.40%(主指標) / 回帰モデル予測 +0.61%。\n(寄り付き前の推定値であり、投資判断の最終責任は利用者本人にあります。)"
 }
