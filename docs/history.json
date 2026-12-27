@@ -766,8 +766,8 @@
 "computed_at": "2026-12-24 08:00 JST",
 "late": false,
 "futures_method": "daily_close",
-"actual_move": null,
-"hit": null
+"actual_move": 0.00815030845853663,
+"hit": false
 },
 {
 "date": "2026-12-25",
@@ -776,6 +776,16 @@
 "computed_at": "2026-12-25 07:59 JST",
 "late": false,
 "futures_method": "daily_close",
+"actual_move": -0.002013205701419168,
+"hit": false
+},
+{
+"date": "2026-12-28",
+"direction": "STRONG_UP",
+"expected_move": 0.01055339406366449,
+"computed_at": "2026-12-28 07:20 JST",
+"late": false,
+"futures_method": "intraday",
 "actual_move": null,
 "hit": null
 }
