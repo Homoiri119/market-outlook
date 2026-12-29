@@ -788,5 +788,15 @@
 "futures_method": "intraday",
 "actual_move": null,
 "hit": null
+},
+{
+"date": "2026-12-29",
+"direction": "UP",
+"expected_move": 0.005340235799532604,
+"computed_at": "2026-12-29 10:57 JST",
+"late": true,
+"futures_method": "daily_close",
+"actual_move": null,
+"hit": null
 }
 ]
