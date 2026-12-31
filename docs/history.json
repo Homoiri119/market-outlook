@@ -806,14 +806,24 @@
 "computed_at": "2026-12-30 08:42 JST",
 "late": false,
 "futures_method": "daily_close",
-"actual_move": null,
-"hit": null
+"actual_move": -0.003148490110288452,
+"hit": false
 },
 {
 "date": "2026-12-31",
 "direction": "FLAT",
 "expected_move": -0.0008771808475023398,
 "computed_at": "2026-12-31 08:41 JST",
+"late": false,
+"futures_method": "daily_close",
+"actual_move": null,
+"hit": null
+},
+{
+"date": "2027-01-01",
+"direction": "STRONG_DOWN",
+"expected_move": -0.012046841577753957,
+"computed_at": "2027-01-01 08:40 JST",
 "late": false,
 "futures_method": "daily_close",
 "actual_move": null,
